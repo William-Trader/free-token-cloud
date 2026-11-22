@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T08:20:29.132Z",
+  "generatedAt": "2026-11-22T08:03:54.132Z",
   "coverage": {
     "totalSources": 64,
     "totalCandidates": 41,
@@ -41,7 +41,7 @@
     "reachable": 58,
     "endpointReachableRate": 96.7,
     "officialVerifiedRate": 35.9,
-    "avgLatencyMs": 1666
+    "avgLatencyMs": 1226
   },
   "maintenance": {
     "checkFrequency": "每日 1 次（GitHub Actions cron + systemd timer）",
