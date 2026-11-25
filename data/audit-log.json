@@ -648,6 +648,34 @@
       "type": "catalog-sync",
       "from": 62,
       "to": 62
+    },
+    {
+      "at": "2026-11-25T09:53:29.201Z",
+      "type": "discovery",
+      "feeds": 3,
+      "candidates": 42,
+      "newLeads": 2
+    },
+    {
+      "at": "2026-11-25T09:53:29.201Z",
+      "type": "verification",
+      "checked": 62,
+      "reachable": 61,
+      "changes": []
+    },
+    {
+      "at": "2026-11-25T09:53:29.201Z",
+      "type": "reconcile",
+      "before": 64,
+      "after": 64,
+      "duplicates": [],
+      "lifecycle": []
+    },
+    {
+      "at": "2026-11-25T09:53:29.201Z",
+      "type": "catalog-sync",
+      "from": 62,
+      "to": 62
     }
   ]
 }
