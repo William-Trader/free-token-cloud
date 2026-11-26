@@ -676,6 +676,49 @@
       "type": "catalog-sync",
       "from": 62,
       "to": 62
+    },
+    {
+      "at": "2026-11-26T09:37:27.581Z",
+      "type": "discovery",
+      "feeds": 3,
+      "candidates": 42,
+      "newLeads": 2
+    },
+    {
+      "at": "2026-11-26T09:37:27.581Z",
+      "type": "verification",
+      "checked": 62,
+      "reachable": 61,
+      "changes": []
+    },
+    {
+      "at": "2026-11-26T09:37:27.581Z",
+      "type": "reconcile",
+      "before": 64,
+      "after": 64,
+      "duplicates": [],
+      "lifecycle": [
+        {
+          "id": "piagent",
+          "from": "active",
+          "to": "deprecated",
+          "at": "2026-11-26T09:37:27.581Z",
+          "reason": "超过 14 天未验证"
+        },
+        {
+          "id": "local-openai-compatible",
+          "from": "active",
+          "to": "deprecated",
+          "at": "2026-11-26T09:37:27.581Z",
+          "reason": "超过 14 天未验证"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-26T09:37:27.581Z",
+      "type": "catalog-sync",
+      "from": 62,
+      "to": 62
     }
   ]
 }
