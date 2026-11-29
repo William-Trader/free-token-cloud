@@ -782,6 +782,41 @@
       "type": "catalog-sync",
       "from": 62,
       "to": 62
+    },
+    {
+      "at": "2026-11-29T08:49:44.662Z",
+      "type": "discovery",
+      "feeds": 3,
+      "candidates": 42,
+      "newLeads": 2
+    },
+    {
+      "at": "2026-11-29T08:49:44.662Z",
+      "type": "verification",
+      "checked": 62,
+      "reachable": 60,
+      "changes": [
+        {
+          "id": "mobile-moma",
+          "from": "degraded",
+          "to": "deprecated",
+          "at": "2026-11-29T08:49:44.662Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:49:44.662Z",
+      "type": "reconcile",
+      "before": 64,
+      "after": 64,
+      "duplicates": [],
+      "lifecycle": []
+    },
+    {
+      "at": "2026-11-29T08:49:44.662Z",
+      "type": "catalog-sync",
+      "from": 62,
+      "to": 62
     }
   ]
 }
