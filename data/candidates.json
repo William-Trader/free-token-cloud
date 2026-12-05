@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T02:02:13.453Z",
+  "generatedAt": "2026-12-05T09:09:53.496Z",
   "generator": "scripts/sources.mjs discover",
   "feedCount": 3,
   "note": "候选池仅作线索；进入注册表必须人工补官方证据并核实额度。",
@@ -8,182 +8,182 @@
     {
       "id": "aion-labs",
       "name": "Aion Labs",
-      "url": "https://www.aionlabs.ai/app/api-keys/",
+      "url": "https://go.manifest.build/aion-labs",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
-      "matchReason": "host"
+      "matchReason": "name-alias"
     },
     {
       "id": "cohere",
       "name": "Cohere",
-      "url": "https://dashboard.cohere.com/api-keys",
+      "url": "https://go.manifest.build/cohere",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
-      "matchReason": "host"
+      "matchReason": "name-alias"
     },
     {
       "id": "google-gemini",
       "name": "Google Gemini",
-      "url": "https://aistudio.google.com/app/apikey",
+      "url": "https://go.manifest.build/google-gemini",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
-      "matchReason": "host"
+      "matchReason": "name-alias"
     },
     {
       "id": "z-ai-zhipu-ai",
       "name": "Z AI (Zhipu AI)",
-      "url": "https://open.bigmodel.cn/usercenter/apikeys",
+      "url": "https://go.manifest.build/z-ai-zhipu-ai",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
-      "matchReason": "host"
+      "matchReason": "name-alias"
     },
     {
       "id": "axforge",
       "name": "AxForge",
-      "url": "https://console.axforge.ai/",
+      "url": "https://go.manifest.build/axforge",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "new",
       "matchReason": null
     },
     {
       "id": "cloudflare-workers-ai",
       "name": "Cloudflare Workers AI",
-      "url": "https://dash.cloudflare.com/profile/api-tokens",
+      "url": "https://go.manifest.build/cloudflare-workers-ai",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
-      "matchReason": "host"
+      "matchReason": "name-alias"
     },
     {
       "id": "gonka-broker",
       "name": "Gonka Broker",
-      "url": "https://app.gonkabroker.com/signup",
+      "url": "https://go.manifest.build/gonka-broker",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
-      "matchReason": "host"
+      "matchReason": "name-alias"
     },
     {
       "id": "groq",
       "name": "Groq",
-      "url": "https://console.groq.com/keys",
+      "url": "https://go.manifest.build/groq",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
-      "matchReason": "host"
+      "matchReason": "name-alias"
     },
     {
       "id": "kilo-code",
       "name": "Kilo Code",
-      "url": "https://app.kilo.ai/profile",
+      "url": "https://go.manifest.build/kilo-code",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
-      "matchReason": "host"
+      "matchReason": "name-alias"
     },
     {
       "id": "llm7-io",
       "name": "LLM7.io",
-      "url": "https://token.llm7.io",
+      "url": "https://go.manifest.build/llm7-io",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
-      "matchReason": "host"
+      "matchReason": "name-alias"
     },
     {
       "id": "nvidia-nim",
       "name": "NVIDIA NIM",
-      "url": "https://build.nvidia.com/explore/discover",
+      "url": "https://go.manifest.build/nvidia-nim",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
-      "disposition": "known",
-      "matchReason": "host"
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
+      "disposition": "new",
+      "matchReason": null
     },
     {
       "id": "openrouter",
       "name": "OpenRouter",
-      "url": "https://openrouter.ai/keys",
+      "url": "https://go.manifest.build/openrouter",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
-      "matchReason": "host"
+      "matchReason": "name-alias"
     },
     {
       "id": "ovhcloud-ai-endpoints",
       "name": "OVHcloud AI Endpoints",
-      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "url": "https://go.manifest.build/ovhcloud-ai-endpoints",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
-      "disposition": "known",
-      "matchReason": "host"
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
+      "disposition": "new",
+      "matchReason": null
     },
     {
       "id": "runcrate",
       "name": "Runcrate",
-      "url": "https://www.runcrate.ai/dashboard/api-keys",
+      "url": "https://go.manifest.build/runcrate",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "new",
       "matchReason": null
     },
     {
       "id": "siliconflow",
       "name": "SiliconFlow",
-      "url": "https://cloud.siliconflow.cn/account/ak",
+      "url": "https://go.manifest.build/siliconflow",
       "feedId": "awesome-free-llm-apis",
       "feedUrl": "https://github.com/mnfst/awesome-free-llm-apis/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/mnfst/awesome-free-llm-apis/contents/README.md",
       "feedLicense": "CC0-1.0",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
-      "matchReason": "host"
+      "matchReason": "name-alias"
     },
     {
       "id": "google-ai-studio",
@@ -193,7 +193,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -205,7 +205,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -217,7 +217,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "name-alias"
     },
@@ -229,7 +229,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -241,7 +241,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -253,7 +253,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -265,7 +265,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -277,7 +277,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -289,7 +289,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -301,7 +301,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "name-alias"
     },
@@ -313,7 +313,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "name-alias"
     },
@@ -325,7 +325,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -337,7 +337,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -349,7 +349,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -361,7 +361,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "name-alias"
     },
@@ -373,7 +373,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "name-alias"
     },
@@ -385,7 +385,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -397,7 +397,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -409,7 +409,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "name-alias"
     },
@@ -421,7 +421,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -433,7 +433,7 @@
       "feedUrl": "https://github.com/steelburn/free-llm-api-resources/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/steelburn/free-llm-api-resources/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "host"
     },
@@ -445,7 +445,7 @@
       "feedUrl": "https://github.com/tashfeenahmed/freellmapi/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/tashfeenahmed/freellmapi/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "name-alias"
     },
@@ -457,7 +457,7 @@
       "feedUrl": "https://github.com/tashfeenahmed/freellmapi/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/tashfeenahmed/freellmapi/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "name-alias"
     },
@@ -469,7 +469,7 @@
       "feedUrl": "https://github.com/tashfeenahmed/freellmapi/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/tashfeenahmed/freellmapi/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "name-alias"
     },
@@ -481,7 +481,7 @@
       "feedUrl": "https://github.com/tashfeenahmed/freellmapi/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/tashfeenahmed/freellmapi/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "name-alias"
     },
@@ -493,7 +493,7 @@
       "feedUrl": "https://github.com/tashfeenahmed/freellmapi/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/tashfeenahmed/freellmapi/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "name-alias"
     },
@@ -505,7 +505,7 @@
       "feedUrl": "https://github.com/tashfeenahmed/freellmapi/blob/main/README.md",
       "feedApiUrl": "https://api.github.com/repos/tashfeenahmed/freellmapi/contents/README.md",
       "feedLicense": "MIT",
-      "retrievedAt": "2026-12-04T02:02:13.453Z",
+      "retrievedAt": "2026-12-05T09:09:53.496Z",
       "disposition": "known",
       "matchReason": "name-alias"
     }
