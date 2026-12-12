@@ -1,7 +1,7 @@
 {
   "version": "6.0.0",
   "schema": "free-token-cloud/sources@1",
-  "updatedAt": "2026-12-11T16:29:01.061Z",
+  "updatedAt": "2026-12-12T15:39:00.701Z",
   "seedDate": "2026-11-12",
   "policy": "data/sources-policy.json",
   "note": "单一数据源（SSOT）。status/verification 由 verify+reconcile 自动更新，请勿手工编辑这两组字段。",
@@ -55,14 +55,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 791,
+        "latencyMs": 1102,
         "checkedUrl": "https://ai.google.dev/gemini-api/docs",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -119,14 +119,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 189,
+        "latencyMs": 197,
         "checkedUrl": "https://console.groq.com/docs/rate-limits",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -180,15 +180,15 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 151,
+        "latencyMs": 217,
         "checkedUrl": "https://docs.nvidia.com/nim/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
         "endpointReachable": true,
-        "lastOkAt": "2026-12-11T16:29:01.061Z"
+        "lastOkAt": "2026-12-12T15:39:00.701Z"
       },
       "dedupeKeys": [
         "id:nvidia",
@@ -241,14 +241,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 540,
+        "latencyMs": 465,
         "checkedUrl": "https://docs.mistral.ai/deployment/laplateforme/overview",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -302,14 +302,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 842,
+        "latencyMs": 724,
         "checkedUrl": "https://openrouter.ai/docs/api-reference/limits",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -364,14 +364,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 383,
+        "latencyMs": 329,
         "checkedUrl": "https://docs.cohere.com/docs/rate-limits",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -425,14 +425,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 1457,
+        "latencyMs": 2706,
         "checkedUrl": "https://modelscope.cn/docs/model-service/API-Inference/intro",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -486,14 +486,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 384,
+        "latencyMs": 305,
         "checkedUrl": "https://docs.ollama.com/cloud",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -546,14 +546,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 2169,
+        "latencyMs": 2265,
         "checkedUrl": "https://docs.siliconflow.cn/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -608,14 +608,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 228,
+        "latencyMs": 244,
         "checkedUrl": "https://huggingface.co/docs/inference-providers/index",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -672,14 +672,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 2238,
+        "latencyMs": 2533,
         "checkedUrl": "https://help.aliyun.com/zh/model-studio/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -733,14 +733,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 226,
+        "latencyMs": 487,
         "checkedUrl": "https://inference-docs.cerebras.ai/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -793,14 +793,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 412,
+        "latencyMs": 535,
         "checkedUrl": "https://docs.sambanova.ai/cloud/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -853,14 +853,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 464,
+        "latencyMs": 388,
         "checkedUrl": "https://deepinfra.com/docs",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -912,14 +912,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 478,
+        "latencyMs": 600,
         "checkedUrl": "https://novita.ai/docs",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -963,15 +963,17 @@
       "note": "属于本项目的本地 agent 桥，不是外部免费源；保留在目录中以便池视图完整。",
       "firstSeenAt": "2026-11-12",
       "addedBy": "existing-catalog",
-      "status": "deprecated",
+      "status": "removed",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "skipped"
       },
       "dedupeKeys": [
         "id:piagent",
         "name:piagent-本地桥"
-      ]
+      ],
+      "removedAt": "2026-12-12T15:39:00.701Z",
+      "removedReason": "长期不可用，自动剔除"
     },
     {
       "id": "llm7",
@@ -1022,14 +1024,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 321,
+        "latencyMs": 188,
         "checkedUrl": "https://docs.llm7.io/guides/models-api",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1080,14 +1082,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 593,
+        "latencyMs": 331,
         "checkedUrl": "https://github.com/pollinations/pollinations/blob/master/APIDOCS.md",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1140,14 +1142,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 244,
+        "latencyMs": 69,
         "checkedUrl": "https://developers.cloudflare.com/workers-ai/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1199,14 +1201,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 1016,
+        "latencyMs": 1014,
         "checkedUrl": "https://docs.requesty.ai/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1256,14 +1258,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 169,
+        "latencyMs": 118,
         "checkedUrl": "https://vercel.com/docs/ai-gateway",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1309,14 +1311,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 2723,
+        "latencyMs": 3283,
         "checkedUrl": "https://docs.github.com/en/copilot",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1361,14 +1363,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 168,
+        "latencyMs": 181,
         "checkedUrl": "https://docs.anthropic.com/en/docs/claude-code/overview",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1412,14 +1414,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 534,
+        "latencyMs": 297,
         "checkedUrl": "https://developers.openai.com/codex/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1462,14 +1464,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 3947,
+        "latencyMs": 5516,
         "checkedUrl": "https://platform.moonshot.cn/docs/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1524,14 +1526,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 616,
+        "latencyMs": 718,
         "checkedUrl": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1590,14 +1592,14 @@
       "addedBy": "existing-catalog",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 4904,
+        "latencyMs": 5379,
         "checkedUrl": "https://platform.moonshot.cn/docs/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1649,14 +1651,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 1369,
+        "latencyMs": 603,
         "checkedUrl": "https://docs.together.ai/docs/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1708,14 +1710,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 534,
+        "latencyMs": 364,
         "checkedUrl": "https://docs.nebius.ai/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1767,14 +1769,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 1119,
+        "latencyMs": 1439,
         "checkedUrl": "https://docs.hyperbolic.xyz/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1826,14 +1828,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 187,
+        "latencyMs": 141,
         "checkedUrl": "https://docs.fireworks.ai/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1929,14 +1931,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 258,
+        "latencyMs": 118,
         "checkedUrl": "https://airforce.ai/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -1984,14 +1986,14 @@
       "addedBy": "existing-catalog",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 403,
-        "latencyMs": 178,
+        "latencyMs": 121,
         "checkedUrl": "https://voidai.app/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2062,14 +2064,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 169,
+        "latencyMs": 130,
         "checkedUrl": "https://kilo.ai/docs/gateway/authentication",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2134,14 +2136,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 352,
+        "latencyMs": 245,
         "checkedUrl": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2192,14 +2194,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 590,
+        "latencyMs": 468,
         "checkedUrl": "https://www.aionlabs.ai/pricing",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2249,14 +2251,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 751,
+        "latencyMs": 818,
         "checkedUrl": "https://docs.gonkabroker.com/guides/billing-and-deposits/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2305,14 +2307,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 120,
+        "latencyMs": 312,
         "checkedUrl": "https://opencode.ai/docs/zen/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2410,14 +2412,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 554,
+        "latencyMs": 642,
         "checkedUrl": "https://docs.ai21.com/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2466,14 +2468,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 5288,
+        "latencyMs": 6261,
         "checkedUrl": "https://developers.upstage.ai/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2522,14 +2524,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 403,
-        "latencyMs": 88,
+        "latencyMs": 139,
         "checkedUrl": "https://docs.nlpcloud.com/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2578,14 +2580,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 1330,
+        "latencyMs": 483,
         "checkedUrl": "https://docs.baseten.co/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2635,14 +2637,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 366,
+        "latencyMs": 405,
         "checkedUrl": "https://modal.com/docs",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2691,14 +2693,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 2072,
+        "latencyMs": 598,
         "checkedUrl": "https://docs.inference.net/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2748,14 +2750,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 615,
+        "latencyMs": 735,
         "checkedUrl": "https://www.scaleway.com/en/docs/generative-apis/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2807,14 +2809,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "active",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 2797,
+        "latencyMs": 2774,
         "checkedUrl": "https://www.alibabacloud.com/help/en/model-studio/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2866,14 +2868,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 5300,
+        "latencyMs": 3731,
         "checkedUrl": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/Wm7fll3np",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2924,14 +2926,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 403,
-        "latencyMs": 2074,
+        "latencyMs": 2167,
         "checkedUrl": "https://www.xfyun.cn/doc/spark/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -2984,14 +2986,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 8158,
+        "latencyMs": 6455,
         "checkedUrl": "https://www.volcengine.com/docs/82379",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -3043,14 +3045,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 4763,
+        "latencyMs": 4184,
         "checkedUrl": "https://developer.qiniu.com/aitokenapi/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -3102,14 +3104,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 8914,
-        "checkedUrl": "https://platform.minimaxi.com/document/price",
+        "latencyMs": 6214,
+        "checkedUrl": "https://platform.minimaxi.com/document/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -3161,14 +3163,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 1363,
+        "latencyMs": 1153,
         "checkedUrl": "https://cloud.tencent.com/document/product/1729",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -3215,15 +3217,15 @@
       ],
       "firstSeenAt": "2026-11-12",
       "addedBy": "discovery-2026-11-12",
-      "status": "degraded",
+      "status": "deprecated",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "unreachable",
         "httpStatus": null,
-        "latencyMs": 11262,
+        "latencyMs": 13341,
         "checkedUrl": "https://www.10086.cn/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 3,
         "lastOkAt": "2026-12-09T12:52:37.375Z",
         "endpointReachable": false,
         "lastError": "The operation was aborted due to timeout"
@@ -3275,14 +3277,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 1927,
+        "latencyMs": 1768,
         "checkedUrl": "https://www.scnet.cn/ui/mall/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -3332,14 +3334,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 1311,
+        "latencyMs": 3238,
         "checkedUrl": "https://platform.lingyiwanwu.com/docs",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -3390,14 +3392,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 394,
+        "latencyMs": 835,
         "checkedUrl": "https://docs.jina.ai/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -3448,14 +3450,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 685,
+        "latencyMs": 1219,
         "checkedUrl": "https://longcat.ai/platform/docs",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -3504,22 +3506,24 @@
       ],
       "firstSeenAt": "2026-11-12",
       "addedBy": "discovery-2026-11-12",
-      "status": "deprecated",
+      "status": "removed",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "http-error",
         "httpStatus": 404,
-        "latencyMs": 1379,
+        "latencyMs": 2224,
         "checkedUrl": "https://mimo.ai.xiaomi.com/docs",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "lastError": "all 4 probe URLs returned non-ok",
-        "consecutiveFailures": 36,
+        "consecutiveFailures": 37,
         "endpointReachable": false
       },
       "dedupeKeys": [
         "id:xiaomi-mimo",
         "name:小米-mimo-开发者平台"
-      ]
+      ],
+      "removedAt": "2026-12-12T15:39:00.701Z",
+      "removedReason": "长期不可用，自动剔除"
     },
     {
       "id": "deepseek-trial",
@@ -3567,14 +3571,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 1497,
+        "latencyMs": 1227,
         "checkedUrl": "https://api-docs.deepseek.com/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -3624,14 +3628,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 951,
+        "latencyMs": 936,
         "checkedUrl": "https://docs.x.ai/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -3681,14 +3685,14 @@
       "addedBy": "discovery-2026-11-12",
       "status": "unverified",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "reachable",
         "httpStatus": 200,
-        "latencyMs": 898,
+        "latencyMs": 479,
         "checkedUrl": "https://platform.openai.com/docs/",
         "checkMethod": "HTTP GET on official docs/pricing URL",
         "consecutiveFailures": 0,
-        "lastOkAt": "2026-12-11T16:29:01.061Z",
+        "lastOkAt": "2026-12-12T15:39:00.701Z",
         "endpointReachable": true
       },
       "dedupeKeys": [
@@ -3728,16 +3732,18 @@
       ],
       "firstSeenAt": "2026-11-12",
       "addedBy": "discovery-2026-11-12",
-      "status": "deprecated",
+      "status": "removed",
       "verification": {
-        "lastCheckedAt": "2026-12-11T16:29:01.061Z",
+        "lastCheckedAt": "2026-12-12T15:39:00.701Z",
         "lastResult": "skipped"
       },
       "dedupeKeys": [
         "id:local-openai-compatible",
         "name:本地-openai-兼容推理-ollama-lm-studio-vllm"
-      ]
+      ],
+      "removedAt": "2026-12-12T15:39:00.701Z",
+      "removedReason": "长期不可用，自动剔除"
     }
   ],
-  "lastReconciledAt": "2026-12-11T16:29:01.061Z"
+  "lastReconciledAt": "2026-12-12T15:39:00.701Z"
 }
