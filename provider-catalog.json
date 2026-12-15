@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-14T15:46:22.683Z",
+  "generatedAt": "2026-12-15T20:23:36.883Z",
   "generatedBy": "scripts/sources.mjs sync",
   "sourceRegistry": "data/sources.json",
   "providers": [
@@ -35,7 +35,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "groq",
@@ -50,7 +50,7 @@
         "qwen/qwen3.8-27b"
       ],
       "quota": "Free Plan：30 RPM / 1,000 RPD / 8,000 TPM / 200,000 TPD（聊天模型，逐模型可能不同）",
-      "note": "permanent-free · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "permanent-free · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "groq",
       "category": "permanent-free",
       "status": "active",
@@ -67,7 +67,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "nvidia",
@@ -98,7 +98,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "mistral",
@@ -113,7 +113,7 @@
         "open-mistral-nemo"
       ],
       "quota": "La Plateforme 免费层（Experiment plan），需手机号验证；Codestral 另有独立免费入口",
-      "note": "permanent-free · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "permanent-free · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "mistral",
       "category": "permanent-free",
       "status": "active",
@@ -130,7 +130,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "openrouter",
@@ -145,7 +145,7 @@
         "openrouter/free"
       ],
       "quota": "免费模型 20 RPM / 50 RPD（所有 :free 模型共享）；一次性充值 ≥ $10 后提升到 1,000 RPD",
-      "note": "gateway · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "gateway · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "openrouter",
       "category": "gateway",
       "status": "active",
@@ -162,7 +162,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "cohere",
@@ -177,7 +177,7 @@
         "command-r7b-12-2024"
       ],
       "quota": "Trial key：1,000 次调用/月、20 RPM，仅限非商业用途，无需信用卡",
-      "note": "permanent-free · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "permanent-free · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "cohere",
       "category": "permanent-free",
       "status": "active",
@@ -194,7 +194,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "modelscope",
@@ -208,7 +208,7 @@
         "Qwen/Qwen3.5-27B"
       ],
       "quota": "注册用户免费：2,000 次/天（总量），单模型动态配额上限 500 次/天；需绑定阿里云账号并实名",
-      "note": "open-quota · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "open-quota · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "modelscope",
       "category": "open-quota",
       "status": "active",
@@ -225,7 +225,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "ollama-cloud",
@@ -239,7 +239,7 @@
         "glm-4.7:cloud"
       ],
       "quota": "提供免费层模型，按官方定价页为准；账号自有 key",
-      "note": "permanent-free · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "permanent-free · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "ollama-cloud",
       "category": "permanent-free",
       "status": "active",
@@ -256,7 +256,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "siliconflow",
@@ -270,7 +270,7 @@
         "Qwen/Qwen2.5-7B-Instruct"
       ],
       "quota": "部分模型永久零价；2026-05-15 起使用免费模型需实名认证（仅支持中国大陆证件，海外用户需联系支持）",
-      "note": "free-model · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "free-model · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "siliconflow",
       "category": "free-model",
       "status": "active",
@@ -287,7 +287,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "huggingface",
@@ -318,7 +318,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "qwen",
@@ -333,7 +333,7 @@
         "qwen3-8b"
       ],
       "quota": "新用户各模型独立免费额度（常见 100 万 Token / 90 天），有效期与模型范围以控制台为准；部分模型另有永久免费额度",
-      "note": "trial-credit · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "qwen",
       "category": "trial-credit",
       "status": "active",
@@ -350,7 +350,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "cerebras",
@@ -364,7 +364,7 @@
         "llama-3.3-70b"
       ],
       "quota": "免费开发者层；另有符合条件账号的推广赠金（约 $5 / 30 天，历史上曾提供，以控制台为准）",
-      "note": "permanent-free · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "permanent-free · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "cerebras",
       "category": "permanent-free",
       "status": "active",
@@ -381,7 +381,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "sambanova",
@@ -395,7 +395,7 @@
         "DeepSeek-V3"
       ],
       "quota": "注册赠金（历史约 $5）与有限的 Developer tier；额度随账号政策变化",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "sambanova",
       "category": "trial-credit",
       "status": "active",
@@ -412,7 +412,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "deepinfra",
@@ -425,7 +425,7 @@
         "meta-llama/Llama-3.3-70B-Instruct"
       ],
       "quota": "BYOK/推广赠金随账号而异，无统一永久免费层",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "deepinfra",
       "category": "trial-credit",
       "status": "active",
@@ -442,7 +442,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "novita",
@@ -455,7 +455,7 @@
         "deepseek/deepseek-v3"
       ],
       "quota": "免费模型与推广赠金随账号而异，以模型目录标价为准",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "novita",
       "category": "trial-credit",
       "status": "active",
@@ -472,7 +472,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "llm7",
@@ -487,7 +487,7 @@
         "codestral-latest"
       ],
       "quota": "匿名可达 turbo 模型；免费 token 上限 1 RPS / 60 RPM / 250 请求每小时 / 100,000 tokens 每 24 小时，额度可能无预告下调",
-      "note": "anonymous · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "anonymous · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "llm7",
       "category": "anonymous",
       "status": "active",
@@ -504,7 +504,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "pollinations",
@@ -518,7 +518,7 @@
         "mistral"
       ],
       "quota": "匿名文本/图像生成端点，无需 key；速率限制按 IP 动态调整",
-      "note": "anonymous · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "anonymous · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "pollinations",
       "category": "anonymous",
       "status": "active",
@@ -535,7 +535,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "cloudflare-workers-ai",
@@ -549,7 +549,7 @@
         "@cf/openai/gpt-oss-120b"
       ],
       "quota": "10,000 Neurons/天免费（全部 Workers AI 用量共享），00:00 UTC 重置；超额不计费而是请求失败；7 个模型需付费计划",
-      "note": "permanent-free · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "permanent-free · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "cloudflare-workers-ai",
       "category": "permanent-free",
       "status": "active",
@@ -566,7 +566,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "requesty",
@@ -579,7 +579,7 @@
         "openai/gpt-oss-120b"
       ],
       "quota": "聚合路由，免费额度随活动变动；需以账号控制台为准",
-      "note": "gateway · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "gateway · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "requesty",
       "category": "gateway",
       "status": "active",
@@ -596,7 +596,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "vercel-ai-gateway",
@@ -609,7 +609,7 @@
         "openai/gpt-oss-120b"
       ],
       "quota": "提供免费额度/免费模型路由，额度与模型范围以官方定价页为准",
-      "note": "gateway · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "gateway · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "vercel-ai-gateway",
       "category": "gateway",
       "status": "active",
@@ -626,7 +626,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "github-copilot",
@@ -652,7 +652,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "claude-code",
@@ -666,7 +666,7 @@
         "claude-opus"
       ],
       "quota": "用户自有订阅，按订阅等级分配用量",
-      "note": "subscription · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "subscription · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "claude-code",
       "category": "subscription",
       "status": "active",
@@ -678,7 +678,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "codex-chatgpt",
@@ -691,7 +691,7 @@
         "gpt-5-codex"
       ],
       "quota": "用户自有 ChatGPT 订阅，按订阅等级分配用量",
-      "note": "subscription · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "subscription · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "codex-chatgpt",
       "category": "subscription",
       "status": "active",
@@ -703,7 +703,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "kimi-code",
@@ -716,7 +716,7 @@
         "kimi-k2"
       ],
       "quota": "用户自有订阅/账号额度",
-      "note": "subscription · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "subscription · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "kimi-code",
       "category": "subscription",
       "status": "active",
@@ -728,7 +728,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "zhipu",
@@ -760,7 +760,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "moonshot",
@@ -774,7 +774,7 @@
         "kimi-k2"
       ],
       "quota": "新用户赠金（社区汇总为 ¥15 代金券），需以控制台为准",
-      "note": "trial-credit · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "moonshot",
       "category": "trial-credit",
       "status": "unverified",
@@ -791,7 +791,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "together",
@@ -804,7 +804,7 @@
         "meta-llama/Llama-3.3-70B-Instruct-Turbo"
       ],
       "quota": "新用户赠金/部分免费端点，额度随账号政策变化",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "together",
       "category": "trial-credit",
       "status": "active",
@@ -821,7 +821,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "nebius",
@@ -834,7 +834,7 @@
         "Qwen/Qwen3-235B-A22B"
       ],
       "quota": "新用户推广赠金，以控制台为准",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "nebius",
       "category": "trial-credit",
       "status": "active",
@@ -851,7 +851,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "hyperbolic",
@@ -864,7 +864,7 @@
         "meta-llama/Llama-3.3-70B-Instruct"
       ],
       "quota": "注册赠金/部分零价模型，以官方定价页为准",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "hyperbolic",
       "category": "trial-credit",
       "status": "active",
@@ -881,7 +881,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "fireworks",
@@ -894,7 +894,7 @@
         "accounts/fireworks/models/llama-v3p3-70b-instruct"
       ],
       "quota": "新用户赠金（社区汇总约 $1 起），以控制台为准",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "fireworks",
       "category": "trial-credit",
       "status": "active",
@@ -911,7 +911,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "airforce",
@@ -922,7 +922,7 @@
       "docsUrl": "https://airforce.ai/",
       "models": [],
       "quota": "keyed 免费/推广槽位，额度随账号政策变化",
-      "note": "gateway · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "gateway · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "airforce",
       "category": "gateway",
       "status": "active",
@@ -939,7 +939,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "voidai",
@@ -950,7 +950,7 @@
       "docsUrl": "https://voidai.app/",
       "models": [],
       "quota": "keyed 免费/推广槽位，额度随账号政策变化",
-      "note": "gateway · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "gateway · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "voidai",
       "category": "gateway",
       "status": "active",
@@ -967,7 +967,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "kilo",
@@ -1004,7 +1004,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "ovh",
@@ -1037,7 +1037,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "aionlabs",
@@ -1051,7 +1051,7 @@
         "aion-labs/aion-3.0-mini"
       ],
       "quota": "永久免费层，无需信用卡：15 RPM / 20,000 tokens/天；偏角色扮演与叙事",
-      "note": "permanent-free · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "permanent-free · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "aionlabs",
       "category": "permanent-free",
       "status": "active",
@@ -1068,7 +1068,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "gonka",
@@ -1082,7 +1082,7 @@
         "deepseek-ai/DeepSeek-V4-Flash-0731"
       ],
       "quota": "永久免费层：短信（非 VoIP）验证后每月至少 1M tokens（按最贵模型计），不结转；仅免费额度时限速更低，模型随网络治理轮换",
-      "note": "open-quota · official · 核查 2026-12-14T15:45:58.858Z",
+      "note": "open-quota · official · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "gonka",
       "category": "open-quota",
       "status": "active",
@@ -1099,7 +1099,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "opencode-zen",
@@ -1113,7 +1113,7 @@
         "nemotron"
       ],
       "quota": "推广期免费模型路由（DeepSeek V4 Flash / Nemotron 等），以官方 Zen 页面为准",
-      "note": "gateway · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "gateway · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "opencode-zen",
       "category": "gateway",
       "status": "active",
@@ -1130,7 +1130,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "ai21",
@@ -1143,7 +1143,7 @@
         "jamba-large"
       ],
       "quota": "注册试用赠金，以控制台为准",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "ai21",
       "category": "trial-credit",
       "status": "active",
@@ -1160,7 +1160,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "upstage",
@@ -1173,7 +1173,7 @@
         "solar-pro2"
       ],
       "quota": "注册试用赠金，以控制台为准",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "upstage",
       "category": "trial-credit",
       "status": "active",
@@ -1190,7 +1190,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "nlpcloud",
@@ -1203,7 +1203,7 @@
         "finetuned-llama-3.1-70b"
       ],
       "quota": "注册试用赠金，以控制台为准",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "nlpcloud",
       "category": "trial-credit",
       "status": "active",
@@ -1220,7 +1220,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "baseten",
@@ -1233,7 +1233,7 @@
         "deepseek-v3"
       ],
       "quota": "注册试用赠金，以控制台为准",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "baseten",
       "category": "trial-credit",
       "status": "active",
@@ -1250,7 +1250,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "modal",
@@ -1263,7 +1263,7 @@
         "self-hosted"
       ],
       "quota": "每月免费计算额度（可用于自托管推理），以官方定价页为准",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "modal",
       "category": "trial-credit",
       "status": "active",
@@ -1280,7 +1280,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "inference-net",
@@ -1293,7 +1293,7 @@
         "llama-3.3-70b"
       ],
       "quota": "注册试用赠金，以控制台为准",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "inference-net",
       "category": "trial-credit",
       "status": "active",
@@ -1310,7 +1310,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "scaleway",
@@ -1323,7 +1323,7 @@
         "llama-3.3-70b-instruct"
       ],
       "quota": "免费层/试用额度，以官方定价页为准",
-      "note": "trial-credit · aggregator · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · aggregator · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "scaleway",
       "category": "trial-credit",
       "status": "active",
@@ -1340,7 +1340,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "alibaba-intl",
@@ -1371,7 +1371,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "baidu-qianfan",
@@ -1386,7 +1386,7 @@
         "ernie-4.5-turbo"
       ],
       "quota": "ERNIE-Speed / ERNIE-Lite 等部分模型永久零价（按 QPS 限速）；另有 ERNIE-4.5 系列每模型约 100 万 Token / 90 天的免费额度（社区汇总，待官方复核）",
-      "note": "free-model · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "free-model · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "baidu-qianfan",
       "category": "free-model",
       "status": "unverified",
@@ -1403,7 +1403,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "xfyun-spark",
@@ -1417,7 +1417,7 @@
         "spark-x2-flash"
       ],
       "quota": "Spark-Lite 永久免费（社区汇总为不限 token / 2 QPS），另有新用户赠金；以官方定价页为准",
-      "note": "free-model · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "free-model · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "xfyun-spark",
       "category": "free-model",
       "status": "unverified",
@@ -1434,7 +1434,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "volcengine-ark",
@@ -1448,7 +1448,7 @@
         "doubao-seed"
       ],
       "quota": "安心体验模式每模型一次性免费 Token；「协作奖励计划」社区汇总为每天 200 万 Token 按天重置（待官方复核）",
-      "note": "trial-credit · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "volcengine-ark",
       "category": "trial-credit",
       "status": "unverified",
@@ -1465,7 +1465,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "qiniu-ai",
@@ -1479,7 +1479,7 @@
         "qwen3"
       ],
       "quota": "社区汇总为 600 万 Token 免费额度、无时效限制（待官方复核）",
-      "note": "trial-credit · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "qiniu-ai",
       "category": "trial-credit",
       "status": "unverified",
@@ -1496,7 +1496,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "minimax",
@@ -1510,7 +1510,7 @@
         "abab6.5s"
       ],
       "quota": "新用户赠金，以控制台为准（社区汇总）",
-      "note": "trial-credit · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "minimax",
       "category": "trial-credit",
       "status": "unverified",
@@ -1527,7 +1527,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "tencent-tokenhub",
@@ -1541,7 +1541,7 @@
         "deepseek-v4"
       ],
       "quota": "新用户免费体验额度，每个主账号限领一次（社区汇总，待官方复核）",
-      "note": "trial-credit · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "tencent-tokenhub",
       "category": "trial-credit",
       "status": "unverified",
@@ -1558,7 +1558,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "mobile-moma",
@@ -1571,10 +1571,10 @@
         "multi-model-router"
       ],
       "quota": "社区汇总为 9000 万 Token 免费额度、整合 300+ 模型（待官方复核）",
-      "note": "trial-credit · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "mobile-moma",
       "category": "trial-credit",
-      "status": "deprecated",
+      "status": "unverified",
       "confidence": "community",
       "evidence": [
         {
@@ -1588,7 +1588,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "scnet",
@@ -1601,7 +1601,7 @@
         "deepseek-v4"
       ],
       "quota": "限时免费 DeepSeek 对话服务与算力配额（社区汇总，待官方复核）",
-      "note": "open-quota · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "open-quota · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "scnet",
       "category": "open-quota",
       "status": "unverified",
@@ -1618,7 +1618,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "yi-lightning",
@@ -1631,7 +1631,7 @@
         "yi-lightning"
       ],
       "quota": "社区汇总为 Yi-Lightning 免费、5 RPM 限速（待官方复核）",
-      "note": "permanent-free · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "permanent-free · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "yi-lightning",
       "category": "permanent-free",
       "status": "unverified",
@@ -1648,7 +1648,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "jina-ai",
@@ -1662,7 +1662,7 @@
         "jina-reranker-v2"
       ],
       "quota": "免费层含 100 万 token 额度（社区汇总），官方定价页为准；专精 embedding / reranker，非对话模型",
-      "note": "permanent-free · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "permanent-free · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "jina-ai",
       "category": "permanent-free",
       "status": "unverified",
@@ -1679,7 +1679,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "longcat",
@@ -1693,7 +1693,7 @@
         "LongCat-Flash-Chat"
       ],
       "quota": "社区汇总 Flash-Lite 系列 5 亿 Token/天、Chat/Thinking 系列 500 万 Token/天，按天重置（待官方复核，数字异常大，仅作线索）",
-      "note": "permanent-free · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "permanent-free · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "longcat",
       "category": "permanent-free",
       "status": "unverified",
@@ -1710,7 +1710,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "deepseek-trial",
@@ -1741,7 +1741,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "xai-grok",
@@ -1754,7 +1754,7 @@
         "grok-4"
       ],
       "quota": "社区汇总 $25/月免费额度（2026 年营销文章口径，未在官方页复核）",
-      "note": "trial-credit · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "xai-grok",
       "category": "trial-credit",
       "status": "unverified",
@@ -1771,7 +1771,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     },
     {
       "id": "openai-trial",
@@ -1784,7 +1784,7 @@
         "gpt-5-mini"
       ],
       "quota": "社区汇总 $5 / 1 个月过期（未在官方页复核，历史上多次调整）",
-      "note": "trial-credit · community · 核查 2026-12-14T15:45:58.858Z",
+      "note": "trial-credit · community · 核查 2026-12-15T20:23:24.669Z",
       "sourceId": "openai-trial",
       "category": "trial-credit",
       "status": "unverified",
@@ -1801,7 +1801,7 @@
           "retrievedAt": "2026-11-12"
         }
       ],
-      "lastCheckedAt": "2026-12-14T15:45:58.858Z"
+      "lastCheckedAt": "2026-12-15T20:23:24.669Z"
     }
   ]
 }
