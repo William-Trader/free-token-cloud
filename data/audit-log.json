@@ -1581,6 +1581,47 @@
       "type": "catalog-sync",
       "from": 59,
       "to": 59
+    },
+    {
+      "at": "2026-12-25T07:42:54.176Z",
+      "type": "discovery",
+      "feeds": 3,
+      "candidates": 46,
+      "newLeads": 8
+    },
+    {
+      "at": "2026-12-25T07:42:54.176Z",
+      "type": "verification",
+      "checked": 59,
+      "reachable": 58,
+      "changes": [
+        {
+          "id": "mobile-moma",
+          "from": "degraded",
+          "to": "unverified",
+          "at": "2026-12-25T07:42:54.176Z"
+        },
+        {
+          "id": "yi-lightning",
+          "from": "unverified",
+          "to": "degraded",
+          "at": "2026-12-25T07:42:54.176Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-25T07:42:54.176Z",
+      "type": "reconcile",
+      "before": 64,
+      "after": 64,
+      "duplicates": [],
+      "lifecycle": []
+    },
+    {
+      "at": "2026-12-25T07:42:54.176Z",
+      "type": "catalog-sync",
+      "from": 59,
+      "to": 59
     }
   ]
 }
