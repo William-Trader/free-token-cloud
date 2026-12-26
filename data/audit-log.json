@@ -1622,6 +1622,41 @@
       "type": "catalog-sync",
       "from": 59,
       "to": 59
+    },
+    {
+      "at": "2026-12-26T07:20:26.404Z",
+      "type": "discovery",
+      "feeds": 3,
+      "candidates": 46,
+      "newLeads": 8
+    },
+    {
+      "at": "2026-12-26T07:20:26.404Z",
+      "type": "verification",
+      "checked": 59,
+      "reachable": 58,
+      "changes": [
+        {
+          "id": "yi-lightning",
+          "from": "degraded",
+          "to": "deprecated",
+          "at": "2026-12-26T07:20:26.404Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T07:20:26.404Z",
+      "type": "reconcile",
+      "before": 64,
+      "after": 64,
+      "duplicates": [],
+      "lifecycle": []
+    },
+    {
+      "at": "2026-12-26T07:20:26.404Z",
+      "type": "catalog-sync",
+      "from": 59,
+      "to": 59
     }
   ]
 }
