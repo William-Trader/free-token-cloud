@@ -1,0 +1,974 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T07:58:40.952Z",
+  "checked": 59,
+  "reachable": 57,
+  "results": [
+    {
+      "id": "gemini",
+      "checkedAt": "2026-12-30T07:58:41.687Z",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 568,
+      "attempts": [
+        {
+          "url": "https://ai.google.dev/gemini-api/docs",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "groq",
+      "checkedAt": "2026-12-30T07:58:41.688Z",
+      "url": "https://console.groq.com/docs/rate-limits",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 108,
+      "attempts": [
+        {
+          "url": "https://console.groq.com/docs/rate-limits",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "nvidia",
+      "checkedAt": "2026-12-30T07:58:41.690Z",
+      "url": "https://docs.nvidia.com/nim/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 116,
+      "attempts": [
+        {
+          "url": "https://docs.nvidia.com/nim/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "mistral",
+      "checkedAt": "2026-12-30T07:58:41.692Z",
+      "url": "https://docs.mistral.ai/deployment/laplateforme/overview",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 442,
+      "attempts": [
+        {
+          "url": "https://docs.mistral.ai/deployment/laplateforme/overview",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "openrouter",
+      "checkedAt": "2026-12-30T07:58:41.693Z",
+      "url": "https://openrouter.ai/docs/api-reference/limits",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 573,
+      "attempts": [
+        {
+          "url": "https://openrouter.ai/docs/api-reference/limits",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "cohere",
+      "checkedAt": "2026-12-30T07:58:41.694Z",
+      "url": "https://docs.cohere.com/docs/rate-limits",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 246,
+      "attempts": [
+        {
+          "url": "https://docs.cohere.com/docs/rate-limits",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "modelscope",
+      "checkedAt": "2026-12-30T07:58:41.695Z",
+      "url": "https://modelscope.cn/docs/model-service/API-Inference/intro",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 1802,
+      "attempts": [
+        {
+          "url": "https://modelscope.cn/docs/model-service/API-Inference/intro",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "ollama-cloud",
+      "checkedAt": "2026-12-30T07:58:41.697Z",
+      "url": "https://docs.ollama.com/cloud",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 288,
+      "attempts": [
+        {
+          "url": "https://docs.ollama.com/cloud",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "siliconflow",
+      "checkedAt": "2026-12-30T07:58:41.797Z",
+      "url": "https://docs.siliconflow.cn/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 2396,
+      "attempts": [
+        {
+          "url": "https://docs.siliconflow.cn/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "huggingface",
+      "checkedAt": "2026-12-30T07:58:41.806Z",
+      "url": "https://huggingface.co/docs/inference-providers/index",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 164,
+      "attempts": [
+        {
+          "url": "https://huggingface.co/docs/inference-providers/index",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "qwen",
+      "checkedAt": "2026-12-30T07:58:41.940Z",
+      "url": "https://help.aliyun.com/zh/model-studio/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 2219,
+      "attempts": [
+        {
+          "url": "https://help.aliyun.com/zh/model-studio/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "cerebras",
+      "checkedAt": "2026-12-30T07:58:41.971Z",
+      "url": "https://inference-docs.cerebras.ai/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 248,
+      "attempts": [
+        {
+          "url": "https://inference-docs.cerebras.ai/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "sambanova",
+      "checkedAt": "2026-12-30T07:58:41.985Z",
+      "url": "https://docs.sambanova.ai/cloud/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 661,
+      "attempts": [
+        {
+          "url": "https://docs.sambanova.ai/cloud/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "deepinfra",
+      "checkedAt": "2026-12-30T07:58:42.134Z",
+      "url": "https://deepinfra.com/docs",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 505,
+      "attempts": [
+        {
+          "url": "https://deepinfra.com/docs",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "novita",
+      "checkedAt": "2026-12-30T07:58:42.219Z",
+      "url": "https://novita.ai/docs",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 356,
+      "attempts": [
+        {
+          "url": "https://novita.ai/docs",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "llm7",
+      "checkedAt": "2026-12-30T07:58:42.255Z",
+      "url": "https://docs.llm7.io/guides/models-api",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 193,
+      "attempts": [
+        {
+          "url": "https://docs.llm7.io/guides/models-api",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "pollinations",
+      "checkedAt": "2026-12-30T07:58:42.266Z",
+      "url": "https://github.com/pollinations/pollinations/blob/master/APIDOCS.md",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 316,
+      "attempts": [
+        {
+          "url": "https://github.com/pollinations/pollinations/blob/master/APIDOCS.md",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "checkedAt": "2026-12-30T07:58:42.448Z",
+      "url": "https://developers.cloudflare.com/workers-ai/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 116,
+      "attempts": [
+        {
+          "url": "https://developers.cloudflare.com/workers-ai/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "requesty",
+      "checkedAt": "2026-12-30T07:58:42.564Z",
+      "url": "https://docs.requesty.ai/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 606,
+      "attempts": [
+        {
+          "url": "https://docs.requesty.ai/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "vercel-ai-gateway",
+      "checkedAt": "2026-12-30T07:58:42.575Z",
+      "url": "https://vercel.com/docs/ai-gateway",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 122,
+      "attempts": [
+        {
+          "url": "https://vercel.com/docs/ai-gateway",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "github-copilot",
+      "checkedAt": "2026-12-30T07:58:42.582Z",
+      "url": "https://docs.github.com/en/copilot",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 2349,
+      "attempts": [
+        {
+          "url": "https://docs.github.com/en/copilot",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "claude-code",
+      "checkedAt": "2026-12-30T07:58:42.639Z",
+      "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 117,
+      "attempts": [
+        {
+          "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "codex-chatgpt",
+      "checkedAt": "2026-12-30T07:58:42.646Z",
+      "url": "https://developers.openai.com/codex/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 526,
+      "attempts": [
+        {
+          "url": "https://developers.openai.com/codex/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "kimi-code",
+      "checkedAt": "2026-12-30T07:58:42.697Z",
+      "url": "https://platform.moonshot.cn/docs/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 4669,
+      "attempts": [
+        {
+          "url": "https://platform.moonshot.cn/docs/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "zhipu",
+      "checkedAt": "2026-12-30T07:58:42.756Z",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 420,
+      "attempts": [
+        {
+          "url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "moonshot",
+      "checkedAt": "2026-12-30T07:58:43.170Z",
+      "url": "https://platform.moonshot.cn/docs/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 4976,
+      "attempts": [
+        {
+          "url": "https://platform.moonshot.cn/docs/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "checkedAt": "2026-12-30T07:58:43.172Z",
+      "url": "https://docs.together.ai/docs/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 462,
+      "attempts": [
+        {
+          "url": "https://docs.together.ai/docs/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "nebius",
+      "checkedAt": "2026-12-30T07:58:43.176Z",
+      "url": "https://docs.nebius.ai/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 333,
+      "attempts": [
+        {
+          "url": "https://docs.nebius.ai/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "hyperbolic",
+      "checkedAt": "2026-12-30T07:58:43.497Z",
+      "url": "https://docs.hyperbolic.xyz/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 941,
+      "attempts": [
+        {
+          "url": "https://docs.hyperbolic.xyz/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "fireworks",
+      "checkedAt": "2026-12-30T07:58:43.509Z",
+      "url": "https://docs.fireworks.ai/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 190,
+      "attempts": [
+        {
+          "url": "https://docs.fireworks.ai/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "airforce",
+      "checkedAt": "2026-12-30T07:58:43.634Z",
+      "url": "https://airforce.ai/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 344,
+      "attempts": [
+        {
+          "url": "https://airforce.ai/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "voidai",
+      "checkedAt": "2026-12-30T07:58:43.699Z",
+      "url": "https://voidai.app/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 403,
+      "latencyMs": 65,
+      "attempts": [
+        {
+          "url": "https://voidai.app/",
+          "httpStatus": 403,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "kilo",
+      "checkedAt": "2026-12-30T07:58:43.764Z",
+      "url": "https://kilo.ai/docs/gateway/authentication",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 198,
+      "attempts": [
+        {
+          "url": "https://kilo.ai/docs/gateway/authentication",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "ovh",
+      "checkedAt": "2026-12-30T07:58:43.962Z",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 203,
+      "attempts": [
+        {
+          "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "aionlabs",
+      "checkedAt": "2026-12-30T07:58:43.978Z",
+      "url": "https://www.aionlabs.ai/pricing",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 583,
+      "attempts": [
+        {
+          "url": "https://docs.aionlabs.ai/",
+          "error": "fetch failed"
+        },
+        {
+          "url": "https://www.aionlabs.ai/pricing",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "gonka",
+      "checkedAt": "2026-12-30T07:58:44.159Z",
+      "url": "https://docs.gonkabroker.com/guides/billing-and-deposits/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 632,
+      "attempts": [
+        {
+          "url": "https://docs.gonkabroker.com/guides/billing-and-deposits/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "opencode-zen",
+      "checkedAt": "2026-12-30T07:58:44.165Z",
+      "url": "https://opencode.ai/docs/zen/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 199,
+      "attempts": [
+        {
+          "url": "https://opencode.ai/docs/zen/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "ai21",
+      "checkedAt": "2026-12-30T07:58:44.193Z",
+      "url": "https://docs.ai21.com/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 445,
+      "attempts": [
+        {
+          "url": "https://docs.ai21.com/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "upstage",
+      "checkedAt": "2026-12-30T07:58:44.364Z",
+      "url": "https://developers.upstage.ai/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 1201,
+      "attempts": [
+        {
+          "url": "https://developers.upstage.ai/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "nlpcloud",
+      "checkedAt": "2026-12-30T07:58:44.438Z",
+      "url": "https://docs.nlpcloud.com/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 403,
+      "latencyMs": 73,
+      "attempts": [
+        {
+          "url": "https://docs.nlpcloud.com/",
+          "httpStatus": 403,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "baseten",
+      "checkedAt": "2026-12-30T07:58:44.511Z",
+      "url": "https://docs.baseten.co/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 1262,
+      "attempts": [
+        {
+          "url": "https://docs.baseten.co/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "modal",
+      "checkedAt": "2026-12-30T07:58:44.561Z",
+      "url": "https://modal.com/docs",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 142,
+      "attempts": [
+        {
+          "url": "https://modal.com/docs",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "inference-net",
+      "checkedAt": "2026-12-30T07:58:44.638Z",
+      "url": "https://docs.inference.net/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 283,
+      "attempts": [
+        {
+          "url": "https://docs.inference.net/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "scaleway",
+      "checkedAt": "2026-12-30T07:58:44.703Z",
+      "url": "https://www.scaleway.com/en/docs/generative-apis/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 555,
+      "attempts": [
+        {
+          "url": "https://www.scaleway.com/en/docs/generative-apis/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "alibaba-intl",
+      "checkedAt": "2026-12-30T07:58:44.791Z",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 1897,
+      "attempts": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "baidu-qianfan",
+      "checkedAt": "2026-12-30T07:58:44.921Z",
+      "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/Wm7fll3np",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 2958,
+      "attempts": [
+        {
+          "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/Wm7fll3np",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "xfyun-spark",
+      "checkedAt": "2026-12-30T07:58:44.931Z",
+      "url": "https://www.xfyun.cn/doc/spark/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 403,
+      "latencyMs": 1917,
+      "attempts": [
+        {
+          "url": "https://www.xfyun.cn/doc/spark/",
+          "httpStatus": 403,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "volcengine-ark",
+      "checkedAt": "2026-12-30T07:58:45.258Z",
+      "url": "https://www.volcengine.com/docs/82379",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 5086,
+      "attempts": [
+        {
+          "url": "https://www.volcengine.com/docs/82379",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "qiniu-ai",
+      "checkedAt": "2026-12-30T07:58:45.565Z",
+      "url": "https://developer.qiniu.com/aitokenapi/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 3175,
+      "attempts": [
+        {
+          "url": "https://developer.qiniu.com/aitokenapi/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "minimax",
+      "checkedAt": "2026-12-30T07:58:45.773Z",
+      "url": "https://platform.minimaxi.com/document/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 5508,
+      "attempts": [
+        {
+          "url": "https://platform.minimaxi.com/document/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "tencent-tokenhub",
+      "checkedAt": "2026-12-30T07:58:46.688Z",
+      "url": "https://cloud.tencent.com/document/product/1729",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 1559,
+      "attempts": [
+        {
+          "url": "https://cloud.tencent.com/document/product/1729",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "mobile-moma",
+      "checkedAt": "2026-12-30T07:58:46.848Z",
+      "url": "https://www.10086.cn/",
+      "result": "unreachable",
+      "ok": false,
+      "httpStatus": null,
+      "latencyMs": 11717,
+      "error": "The operation was aborted due to timeout",
+      "attempts": [
+        {
+          "url": "https://www.10086.cn/",
+          "error": "fetch failed"
+        },
+        {
+          "url": "https://api.moma.cn/v1",
+          "error": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "id": "scnet",
+      "checkedAt": "2026-12-30T07:58:47.366Z",
+      "url": "https://www.scnet.cn/ui/mall/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 1560,
+      "attempts": [
+        {
+          "url": "https://www.scnet.cn/ui/mall/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "yi-lightning",
+      "checkedAt": "2026-12-30T07:58:47.879Z",
+      "url": "https://platform.lingyiwanwu.com/docs",
+      "result": "http-error",
+      "ok": false,
+      "httpStatus": 404,
+      "latencyMs": 23232,
+      "error": "all 4 probe URLs returned non-ok",
+      "attempts": [
+        {
+          "url": "https://platform.lingyiwanwu.com/docs",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "url": "https://platform.lingyiwanwu.com/pricing",
+          "httpStatus": 404,
+          "ok": false
+        },
+        {
+          "url": "https://platform.lingyiwanwu.com/",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "url": "https://api.lingyiwanwu.com/v1",
+          "httpStatus": 404,
+          "ok": false
+        }
+      ]
+    },
+    {
+      "id": "jina-ai",
+      "checkedAt": "2026-12-30T07:58:48.146Z",
+      "url": "https://docs.jina.ai/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 784,
+      "attempts": [
+        {
+          "url": "https://docs.jina.ai/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "longcat",
+      "checkedAt": "2026-12-30T07:58:48.247Z",
+      "url": "https://longcat.ai/platform/docs",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 1157,
+      "attempts": [
+        {
+          "url": "https://longcat.ai/platform/docs",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "deepseek-trial",
+      "checkedAt": "2026-12-30T07:58:48.740Z",
+      "url": "https://api-docs.deepseek.com/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 717,
+      "attempts": [
+        {
+          "url": "https://api-docs.deepseek.com/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "xai-grok",
+      "checkedAt": "2026-12-30T07:58:48.926Z",
+      "url": "https://docs.x.ai/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 783,
+      "attempts": [
+        {
+          "url": "https://docs.x.ai/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "openai-trial",
+      "checkedAt": "2026-12-30T07:58:48.930Z",
+      "url": "https://platform.openai.com/docs/",
+      "result": "reachable",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 785,
+      "attempts": [
+        {
+          "url": "https://platform.openai.com/docs/",
+          "httpStatus": 200,
+          "ok": true
+        }
+      ]
+    }
+  ]
+}
