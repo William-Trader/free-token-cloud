@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T07:59:11.125Z",
+  "generatedAt": "2026-12-31T07:59:15.962Z",
   "coverage": {
     "totalSources": 64,
-    "totalCandidates": 46,
-    "newCandidates": 8,
+    "totalCandidates": 49,
+    "newCandidates": 11,
     "activeSources": 44,
-    "degradedSources": 0,
-    "unverifiedSources": 15,
+    "degradedSources": 1,
+    "unverifiedSources": 14,
     "deprecatedSources": 0,
     "removedSources": 5,
     "officialConfidence": 25,
@@ -38,10 +38,10 @@
   },
   "availability": {
     "checked": 60,
-    "reachable": 57,
-    "endpointReachableRate": 95,
+    "reachable": 58,
+    "endpointReachableRate": 96.7,
     "officialVerifiedRate": 32.8,
-    "avgLatencyMs": 1072
+    "avgLatencyMs": 1558
   },
   "maintenance": {
     "checkFrequency": "每日 1 次（GitHub Actions cron + systemd timer）",
