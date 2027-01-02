@@ -1846,6 +1846,34 @@
       "type": "catalog-sync",
       "from": 59,
       "to": 59
+    },
+    {
+      "at": "2027-01-02T07:48:07.757Z",
+      "type": "discovery",
+      "feeds": 3,
+      "candidates": 50,
+      "newLeads": 12
+    },
+    {
+      "at": "2027-01-02T07:48:07.757Z",
+      "type": "verification",
+      "checked": 59,
+      "reachable": 58,
+      "changes": []
+    },
+    {
+      "at": "2027-01-02T07:48:07.757Z",
+      "type": "reconcile",
+      "before": 64,
+      "after": 64,
+      "duplicates": [],
+      "lifecycle": []
+    },
+    {
+      "at": "2027-01-02T07:48:07.757Z",
+      "type": "catalog-sync",
+      "from": 59,
+      "to": 59
     }
   ]
 }
